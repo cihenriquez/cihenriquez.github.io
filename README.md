@@ -13,6 +13,8 @@ Live at **https://cihenriquez.github.io**, in Spanish (`/`) and English (`/en/`)
   - **Iron Impact**: a smart striking target for HEMA and combat sports, with reactive LED sensor panels, a universal mount, and a companion app over BLE.
   - **Air purification control board**: a redesigned control board, hardware and firmware, for an air purification unit used in car workshops, built to be installed, configured, diagnosed, and updated by technicians in the field.
   - **3-axis robotic stabilizer**: a gimbal with a BNO055 IMU, an ATmega328P control board, and three PID loops, simulated in Simulink before it was built.
+  - **HEMA Chile website**: the site of HEMA Chile (hemachile.cl), built with Claude Code, with a sword drawn to scale, a weapons timeline, and a club map.
+  - **Praelium Australis website**: the site of the Praelium Australis HEMA club (praeliumaustralis.cl), built in WordPress with Elementor.
 - **Circuit board background**: the crest at the top left is the starting point of a random PCB drawn behind the page. A new board is laid out on each visit, with component footprints, vias, and traces routed at 90 and 45 degrees. The board grows as you scroll down to each part of the page. Visitors who prefer reduced motion see the full board right away.
 
 ## How it's built

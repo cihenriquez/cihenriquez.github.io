@@ -22,6 +22,10 @@ const img = (f: string) => `/projects/thegame/${f}`;
 const img4 = (f: string) => `/projects/purificador/${f}`;
 const img5 = (f: string) => `/projects/estabilizador/${f}`;
 const img6 = (f: string) => `/projects/posicionador/${f}`;
+const img7 = (f: string) => `/projects/hema-chile/${f}`;
+const img8 = (f: string) => `/projects/praelium/${f}`;
+const HEMA_CHILE = 'https://hemachile.cl';
+const PRAELIUM = 'https://praeliumaustralis.cl';
 const GIMBAL_VIDEO = 'Rixvificvl4';
 
 export const content = {
@@ -90,6 +94,26 @@ export const content = {
         imageAlt: 'Estructura del estabilizador en madera, con un motor en el brazo superior y dos motores en la base',
         href: '/proyectos/estabilizador/',
         slug: 'stabilizer',
+        other: true,
+      },
+      {
+        title: 'Sitio web de HEMA Chile',
+        summary: 'El sitio de HEMA Chile, la agrupación de clubes de esgrima histórica de alcance nacional, que presido. Explica la disciplina con una espada dibujada a escala y una línea de tiempo de armas, tiene un mapa de clubes y publica la solicitud de reconocimiento deportivo. Lo hice completo, con Claude Code.',
+        tags: ['React', 'Leaflet', 'Claude Code', 'GitHub Pages'],
+        image: img7('que-es-hema.jpg'),
+        imageAlt: 'Página «¿Qué es HEMA?» del sitio de HEMA Chile: un esgrimista ilustrado, el título y una espada larga dibujada a escala sobre una regla en centímetros',
+        href: '/proyectos/hema-chile/',
+        slug: 'hema-chile',
+        other: true,
+      },
+      {
+        title: 'Sitio web de Praelium Australis',
+        summary: 'El sitio de Praelium Australis, el club de HEMA de Santiago que cofundé y presido. Presenta el club, los cursos por arma y los instructores, y recibe las inscripciones con un formulario. Lo hice completo en WordPress con Elementor.',
+        tags: ['WordPress', 'Elementor'],
+        image: img8('home.jpg'),
+        imageAlt: 'Portada del sitio de Praelium Australis: el escudo naranja del club, el menú lateral y un esgrimista con chaqueta naranja y espada larga',
+        href: '/proyectos/praelium-australis/',
+        slug: 'praelium',
         other: true,
       },
     ],
@@ -427,6 +451,76 @@ export const content = {
           },
         ],
       },
+      'hema-chile': {
+        title: 'Sitio web de HEMA Chile',
+        lead: 'HEMA Chile es la agrupación de clubes de esgrima histórica europea (HEMA) de alcance nacional, y soy su presidente. Hice su sitio completo usando Claude Code. Explica la disciplina a quien no la conoce, reúne a los clubes en un mapa y publica la solicitud para que HEMA sea reconocida como deporte en Chile.',
+        facts: [
+          ['Mi rol', 'Diseño y desarrollo del sitio completo, con Claude Code'],
+          ['Stack', 'React, Leaflet con mapas de OpenFreeMap, GitHub Pages detrás de Cloudflare'],
+          ['Estado', 'En línea en hemachile.cl, en español e inglés'],
+        ],
+        links: [['Ver hemachile.cl', HEMA_CHILE]],
+        sections: [
+          {
+            heading: 'Explicar HEMA a quien no la conoce',
+            paragraphs: [
+              'La página «¿Qué es HEMA?» parte de las dudas de quien ve la disciplina por primera vez. Una espada larga dibujada a escala sobre una regla en centímetros muestra cómo son los simuladores que se usan: pesan entre 1,3 y 1,7 kg, no tienen filo, se doblan en la estocada y llevan la punta protegida.',
+              'Más abajo, una línea de tiempo ubica once armas entre los siglos XIV y XIX. Al elegir una, se dibuja a escala y aparecen su época, sus maestros y sus fuentes. La página sigue con un juego, «¿Punto o no?», que pone al visitante en el lugar del juez, y con tarjetas que responden a los mitos más comunes.',
+            ],
+            figures: [
+              { src: img7('que-es-hema.jpg'), alt: 'Página «¿Qué es HEMA?»: un esgrimista ilustrado, el título «HEMA es esgrima europea reconstruida desde los libros» y una espada larga a escala con cuatro puntos numerados', caption: 'La página «¿Qué es HEMA?», con la espada larga dibujada a escala.', wide: true },
+              { src: img7('weapons.jpg'), alt: 'Línea de tiempo con once armas entre 1300 y 1900; la espada larga está seleccionada y su barra aparece en rojo', caption: 'La línea de tiempo de armas, con la espada larga seleccionada.', wide: true },
+            ],
+          },
+          {
+            heading: 'Mapa de clubes',
+            paragraphs: [
+              'El mapa muestra los clubes que integran HEMA Chile, de Atacama a Los Lagos. Los marcadores cercanos se agrupan, y al elegir un club aparece su ficha con la dirección, los horarios, el contacto y las armas que enseña. Usa Leaflet con mapas de OpenFreeMap, hechos con datos de OpenStreetMap.',
+            ],
+            figures: [
+              { src: img7('map.jpg'), alt: 'Mapa de Chile con marcadores de clubes, dos de ellos agrupados con los números 3 y 2, y a la derecha la ficha de un club con dirección, horarios, contacto y especialidades', caption: 'El mapa de clubes, con la ficha del club elegido a la derecha.', wide: true },
+            ],
+          },
+          {
+            heading: 'El reconocimiento deportivo y la comunidad',
+            paragraphs: [
+              'La portada publica la solicitud que representantes de 14 clubes y HEMA Chile presentaron al Ministerio del Deporte el 23 de noviembre de 2026 para que HEMA sea reconocida como deporte, con el documento para descargar. Otras secciones explican qué es HEMA Chile, guardan el registro de las ediciones del congreso nacional CAMO y muestran en qué etapa está Chile dentro de la federación internacional IFHEMA.',
+              'El sitio tiene tema claro y oscuro, versión en inglés y un diseño que se adapta al teléfono.',
+            ],
+            figures: [
+              { src: img7('ifhema-dark.jpg'), alt: 'Página de IFHEMA en tema oscuro, con cuatro etapas: observador y solicitud de reconocimiento marcadas como logradas, federación nacional y miembro pleno pendientes', caption: 'La página de IFHEMA en el tema oscuro, con las etapas de Chile hacia la membresía plena.', wide: true },
+              { src: img7('mobile.jpg'), alt: 'El sitio en un teléfono: el logo de HEMA Chile, el menú con seis secciones, los botones de idioma y de tema, y el comienzo de la página «¿Qué es HEMA?»', caption: 'El sitio en un teléfono.', tall: true },
+            ],
+          },
+        ],
+      },
+      praelium: {
+        title: 'Sitio web de Praelium Australis',
+        lead: 'Praelium Australis es un club de HEMA (artes marciales históricas europeas) de Santiago, que cofundé y presido. Hice su sitio completo en WordPress con Elementor: presenta el club y su sistema de cursos, y recibe las inscripciones de quienes quieren empezar.',
+        facts: [
+          ['Mi rol', 'Diseño y desarrollo del sitio completo'],
+          ['Stack', 'WordPress, Elementor'],
+          ['Estado', 'En línea en praeliumaustralis.cl'],
+        ],
+        links: [['Ver praeliumaustralis.cl', PRAELIUM]],
+        sections: [
+          {
+            heading: 'El sitio',
+            paragraphs: [
+              'La portada explica qué es HEMA y qué ofrece el club, invita a probar las dos primeras semanas gratis y responde las preguntas frecuentes de quien llega por primera vez. Cada curso tiene su página (Fundamentos, Espada larga, Sable, Espada y broquel) con sus contenidos y sus fuentes, y hay secciones para los instructores y para los eventos.',
+            ],
+            figures: [
+              { src: img8('home.jpg'), alt: 'Portada del sitio de Praelium Australis: el escudo naranja del club, el menú lateral, un esgrimista con chaqueta naranja y espada larga, y el botón «¡Prueba tus primeras 2 semanas GRATIS!»', caption: 'La portada del sitio.', wide: true },
+            ],
+          },
+          {
+            heading: 'Inscripción',
+            paragraphs: [
+              'La página de inscripción reúne el costo de la membresía, los horarios y el lugar de entrenamiento, junto a un formulario con el que cada persona reserva su cupo para el siguiente inicio de cursos. El sitio tiene además un acceso para miembros.',
+            ],
+          },
+        ],
+      },
     },
   },
   en: {
@@ -494,6 +588,26 @@ export const content = {
         imageAlt: 'Wooden frame of the stabilizer, with one motor on the upper arm and two motors on the base',
         href: '/en/projects/stabilizer/',
         slug: 'stabilizer',
+        other: true,
+      },
+      {
+        title: 'HEMA Chile website',
+        summary: 'The website of HEMA Chile, the nationwide group of historical fencing clubs, which I chair. It explains the discipline with a sword drawn to scale and a timeline of weapons, has a club map, and publishes the request for official recognition as a sport. I built all of it, with Claude Code.',
+        tags: ['React', 'Leaflet', 'Claude Code', 'GitHub Pages'],
+        image: img7('que-es-hema.jpg'),
+        imageAlt: 'The "What is HEMA?" page of the HEMA Chile website: an illustrated fencer, the title and a longsword drawn to scale over a ruler in centimeters',
+        href: '/en/projects/hema-chile/',
+        slug: 'hema-chile',
+        other: true,
+      },
+      {
+        title: 'Praelium Australis website',
+        summary: 'The website of Praelium Australis, the HEMA club in Santiago that I co-founded and chair. It presents the club, its courses by weapon and its instructors, and takes sign-ups through a form. I built all of it in WordPress with Elementor.',
+        tags: ['WordPress', 'Elementor'],
+        image: img8('home.jpg'),
+        imageAlt: 'Home page of the Praelium Australis website: the orange club crest, the side menu and a fencer in an orange jacket holding a longsword',
+        href: '/en/projects/praelium-australis/',
+        slug: 'praelium',
         other: true,
       },
     ],
@@ -827,6 +941,76 @@ export const content = {
             paragraphs: [
               'The stabilizer works within about ±90° of its base position: with a single sensor a change of axes cannot be detected, and gimbal lock appears. It converges quickly to the reference, and joystick adjustment reaches better than one degree. The battery lasts about ten minutes of continuous use.',
               'What fell short was precision. The geared DC motors have almost 5° of backlash that the controller cannot correct, and on the yaw axis the error exceeded the spec. The limit was the actuators, not the control: the next version would use gearless brushless motors, like commercial stabilizers, which did not fit the course budget.',
+            ],
+          },
+        ],
+      },
+      'hema-chile': {
+        title: 'HEMA Chile website',
+        lead: 'HEMA Chile is the nationwide group of historical European martial arts (HEMA) clubs in Chile, and I am its president. I built its entire website using Claude Code. It explains the discipline to people who have never seen it, puts the clubs on a map, and publishes the request for HEMA to be officially recognized as a sport in Chile.',
+        facts: [
+          ['My role', 'Design and development of the entire site, with Claude Code'],
+          ['Stack', 'React, Leaflet with OpenFreeMap maps, GitHub Pages behind Cloudflare'],
+          ['Status', 'Live at hemachile.cl, in Spanish and English'],
+        ],
+        links: [['Visit hemachile.cl', HEMA_CHILE]],
+        sections: [
+          {
+            heading: 'Explaining HEMA to newcomers',
+            paragraphs: [
+              'The "What is HEMA?" page starts from the questions people have when they first see the discipline. A longsword drawn to scale over a ruler in centimeters shows what the training swords are like: they weigh between 1.3 and 1.7 kg, have no edge, flex on a thrust and have a protected tip.',
+              'Further down, a timeline places eleven weapons between the 14th and 19th centuries. Picking one draws it to scale and shows its period, its masters and its sources. The page continues with a game, "Point or not?", that puts the visitor in the judge\'s place, and with cards that answer the most common myths.',
+            ],
+            figures: [
+              { src: img7('que-es-hema.jpg'), alt: 'The "What is HEMA?" page, in Spanish: an illustrated fencer, the headline and a longsword drawn to scale with four numbered points', caption: 'The "What is HEMA?" page, with the longsword drawn to scale (Spanish version).', wide: true },
+              { src: img7('weapons.jpg'), alt: 'Timeline with eleven weapons between 1300 and 1900; the longsword is selected and its bar is shown in red', caption: 'The weapons timeline, with the longsword selected.', wide: true },
+            ],
+          },
+          {
+            heading: 'Club map',
+            paragraphs: [
+              'The map shows the member clubs of HEMA Chile, from Atacama to Los Lagos. Nearby markers are grouped, and picking a club opens its card with the address, schedule, contact details and the weapons it teaches. It uses Leaflet with OpenFreeMap maps, built on OpenStreetMap data.',
+            ],
+            figures: [
+              { src: img7('map.jpg'), alt: 'Map of Chile with club markers, two of them grouped with the numbers 3 and 2, and on the right a club card with address, schedule, contact details and specialties', caption: 'The club map, with the selected club\'s card on the right.', wide: true },
+            ],
+          },
+          {
+            heading: 'Sport recognition and the community',
+            paragraphs: [
+              'The home page publishes the request that representatives of 14 clubs and HEMA Chile filed with Chile\'s Ministry of Sport on November 23, 2026 for HEMA to be recognized as a sport, with the document available for download. Other sections explain what HEMA Chile is, keep a record of the editions of the national congress (CAMO), and show where Chile stands within the international federation, IFHEMA.',
+              'The site has light and dark themes, an English version and a layout that adapts to phones.',
+            ],
+            figures: [
+              { src: img7('ifhema-dark.jpg'), alt: 'The IFHEMA page in the dark theme, with four stages: observer and recognition request marked as done, national federation and full member pending', caption: 'The IFHEMA page in the dark theme, with Chile\'s stages toward full membership.', wide: true },
+              { src: img7('mobile.jpg'), alt: 'The site on a phone: the HEMA Chile logo, the menu with six sections, the language and theme buttons, and the start of the "What is HEMA?" page', caption: 'The site on a phone.', tall: true },
+            ],
+          },
+        ],
+      },
+      praelium: {
+        title: 'Praelium Australis website',
+        lead: 'Praelium Australis is a HEMA (historical European martial arts) club in Santiago that I co-founded and chair. I built its entire website in WordPress with Elementor: it presents the club and its course system, and takes sign-ups from people who want to start.',
+        facts: [
+          ['My role', 'Design and development of the entire site'],
+          ['Stack', 'WordPress, Elementor'],
+          ['Status', 'Live at praeliumaustralis.cl'],
+        ],
+        links: [['Visit praeliumaustralis.cl', PRAELIUM]],
+        sections: [
+          {
+            heading: 'The site',
+            paragraphs: [
+              'The home page explains what HEMA is and what the club offers, invites visitors to try the first two weeks for free, and answers the questions newcomers usually ask. Each course has its own page (Fundamentals, Longsword, Saber, Sword and Buckler) with its contents and sources, and there are sections for the instructors and for events.',
+            ],
+            figures: [
+              { src: img8('home.jpg'), alt: 'Home page of the Praelium Australis website: the orange club crest, the side menu, a fencer in an orange jacket holding a longsword, and a button offering the first two weeks for free', caption: 'The home page of the site.', wide: true },
+            ],
+          },
+          {
+            heading: 'Sign-up',
+            paragraphs: [
+              'The sign-up page brings together the membership fee, the schedule and the training location, next to a form each person uses to reserve a spot for the next course start. The site also has a members area.',
             ],
           },
         ],
